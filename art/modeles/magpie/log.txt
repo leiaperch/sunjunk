@@ -1,0 +1,22 @@
+03:03:04 | INFO: Data are loaded, start creating Blender stuff
+03:03:04 | INFO: Blender create Mesh node tripo_mesh_642abf1e-a363-42cd-88d5-ed64cc5580fc
+03:03:05 | INFO: glTF import finished in 0.60s
+Info: Removed 4642 vertices
+SOMMETS SANS POIDS 0
+03:03:10 | INFO: Data are loaded, start creating Blender stuff
+03:03:10 | INFO: Blender create Mesh node tripo_mesh_a4985417-1a6d-49c7-aad6-e69ace82053b
+03:03:10 | INFO: glTF import finished in 0.34s
+03:03:10 | INFO: Data are loaded, start creating Blender stuff
+03:03:10 | INFO: Blender create Mesh node tripo_mesh_a4985417-1a6d-49c7-aad6-e69ace82053b
+03:03:11 | INFO: glTF import finished in 0.42s
+TRIANGLES {'Magpie': 14000, 'Perche': 1532, 'Ferraille': 5200, 'Plateau': 70}
+CLIP repos images 1 91 hors de portée (cm) {}
+CLIP course images 101 114 hors de portée (cm) {'foot.L': 2.9, 'foot.R': 3.6}
+CLIP coup images 124 146 hors de portée (cm) {'hand.L': 0.8, 'hand.R': 22.4}
+DEMO images 156 321
+Info: Packed 1 file(s)
+Info: Saved as "magpie.blend"
+ENREGISTRE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

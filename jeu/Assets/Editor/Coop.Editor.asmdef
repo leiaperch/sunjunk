@@ -1,0 +1,1 @@
+{ "name": "Coop.Editor", "rootNamespace": "Coop.EditorTools", "references": ["Coop.Sim", "Coop.Net", "Coop.UI", "Coop.Game", "UnityEngine.UI", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Universal.Editor", "Unity.RenderPipelines.Core.Runtime", "Unity.InputSystem"], "includePlatforms": ["Editor"], "autoReferenced": true }

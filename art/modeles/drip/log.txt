@@ -1,0 +1,22 @@
+03:03:04 | INFO: Data are loaded, start creating Blender stuff
+03:03:04 | INFO: Blender create Mesh node tripo_mesh_2a382e91-6008-4b93-a858-9dc9de31abc9
+03:03:04 | INFO: glTF import finished in 0.64s
+Info: Removed 3393 vertices
+SOMMETS SANS POIDS 0
+03:03:09 | INFO: Data are loaded, start creating Blender stuff
+03:03:09 | INFO: Blender create Mesh node tripo_mesh_a14640bc-88a8-4ae2-8a2c-f9261e56fda6
+03:03:09 | INFO: glTF import finished in 0.22s
+03:03:10 | INFO: Data are loaded, start creating Blender stuff
+03:03:10 | INFO: Blender create Mesh node tripo_mesh_a14640bc-88a8-4ae2-8a2c-f9261e56fda6
+03:03:10 | INFO: glTF import finished in 0.27s
+TRIANGLES {'Drip': 14000, 'Bonbonne': 3399, 'Sangle': 352, 'Pistolet': 3000, 'Tuyau': 448}
+CLIP repos images 1 97 hors de portée (cm) {'hand.R': 11.3}
+CLIP course images 107 121 hors de portée (cm) {'foot.L': 8.6, 'foot.R': 8.5}
+CLIP coup images 131 152 hors de portée (cm) {'hand.R': 10.7}
+DEMO images 162 325
+Info: Packed 1 file(s)
+Info: Saved as "drip.blend"
+ENREGISTRE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

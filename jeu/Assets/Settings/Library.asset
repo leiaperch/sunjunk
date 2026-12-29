@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f1b467f4a2218643b4a1fad6c1c96bb, type: 3}
+  m_Name: Library
+  m_EditorClassIdentifier: 
+  heroes:
+  - prefab: {fileID: 919132149155446097, guid: 6813d4334efcc7b478e2a0c3e8955316, type: 3}
+    body: {fileID: 2100000, guid: c6a0eec4e0e38024cadb9c6d5dfec1c6, type: 2}
+    gear: {fileID: 2100000, guid: 9bd3ac9f8d67a954584f7b64d3b579c5, type: 2}
+    costume: {fileID: 2100000, guid: b86a98aac5de1af43a46b421e34c029b, type: 2}
+    linen: {fileID: 2100000, guid: 2bacec508039f764a8843a41a6c43a78, type: 2}
+    fireClips: []
+    fireTimes: []
+  - prefab: {fileID: 919132149155446097, guid: a5ee0e0a1178f2d4abe9991113c671dc, type: 3}
+    body: {fileID: 2100000, guid: 642947239a6cef045bd75d50b5f57a63, type: 2}
+    gear: {fileID: 2100000, guid: 0bca29464c7f27946a6f1340aca01116, type: 2}
+    costume: {fileID: 2100000, guid: db07ded5f9e285940b11411be3337dfc, type: 2}
+    linen: {fileID: 2100000, guid: 65a5ddbee3b110e4581434f34fb07062, type: 2}
+    fireClips: []
+    fireTimes: []
+  - prefab: {fileID: 919132149155446097, guid: efeacef11a28e134bb4712d2f44c94ad, type: 3}
+    body: {fileID: 2100000, guid: da5c5a6c5627aee4a8614bf7a2377d13, type: 2}
+    gear: {fileID: 2100000, guid: f7f6fff65dafa404fbf27e7774b1b817, type: 2}
+    costume: {fileID: 2100000, guid: cb7ceaaded94c004f9e715c95331c372, type: 2}
+    linen: {fileID: 2100000, guid: 01a08fb522f93634db167979bda9dd12, type: 2}
+    fireClips:
+    - coup
+    - super
+    fireTimes:
+    - 0.3
+    - 0.5
+  - prefab: {fileID: 919132149155446097, guid: b7a1f157999ded9419fe11a746135754, type: 3}
+    body: {fileID: 2100000, guid: a40a1bda351cf2c4384a612964bf1bf6, type: 2}
+    gear: {fileID: 2100000, guid: 13b263058e244e94dbad5568a3654caf, type: 2}
+    costume: {fileID: 2100000, guid: 09c53d9cb4aa4904dac52564b98b2f41, type: 2}
+    linen: {fileID: 2100000, guid: ec79d371069c9b2469a84e50403524f4, type: 2}
+    fireClips: []
+    fireTimes: []
+  - prefab: {fileID: 919132149155446097, guid: e7f7c6e165f64cc4b98ff0ac5039d341, type: 3}
+    body: {fileID: 2100000, guid: c78d3cc097ea88b469e043b0900648d9, type: 2}
+    gear: {fileID: 0}
+    costume: {fileID: 0}
+    linen: {fileID: 0}
+    fireClips: []
+    fireTimes: []
+  - prefab: {fileID: 919132149155446097, guid: 10be636d8e57491448a442434fe6f21c, type: 3}
+    body: {fileID: 2100000, guid: c511373e2d3eeef4bb1636804e70bb5d, type: 2}
+    gear: {fileID: 0}
+    costume: {fileID: 0}
+    linen: {fileID: 0}
+    fireClips: []
+    fireTimes: []
+  - prefab: {fileID: 919132149155446097, guid: 1d13af5aac077b14a8c2ca7008409b6f, type: 3}
+    body: {fileID: 2100000, guid: c8a1575a66c21ea4abe6f53a4cf83155, type: 2}
+    gear: {fileID: 2100000, guid: 5ce3fe814c0684449a3733b1d3bc07d6, type: 2}
+    costume: {fileID: 0}
+    linen: {fileID: 0}
+    fireClips: []
+    fireTimes: []
+  - prefab: {fileID: 919132149155446097, guid: 19afc7b7777136449bc89402d12a5121, type: 3}
+    body: {fileID: 2100000, guid: be8493597f4a45545b934679fa62f9b2, type: 2}
+    gear: {fileID: 0}
+    costume: {fileID: 0}
+    linen: {fileID: 0}
+    fireClips: []
+    fireTimes: []
+  lizard:
+    prefab: {fileID: 919132149155446097, guid: 955a6c5d1e9a4c045945f35ea600d517, type: 3}
+    body: {fileID: 2100000, guid: 5b309faf52c00934fb3b54f703ba2610, type: 2}
+    gear: {fileID: 0}
+    costume: {fileID: 0}
+    linen: {fileID: 0}
+    fireClips: []
+    fireTimes: []
+  cloud: {fileID: 919132149155446097, guid: 7ac6e9d5c03a53842b94ca16b2e13e86, type: 3}
+  paint: {fileID: 2100000, guid: f5da719b1af01074685bfc0247cc77a3, type: 2}
+  sand: {fileID: 2100000, guid: 5b2ef70374bd8944a82d5978235ad492, type: 2}
+  water: {fileID: 2100000, guid: 455527df54408434c8fc0773aec26c12, type: 2}
+  mark: {fileID: 2100000, guid: 38fd2ec291b930d429f7a34a87a14efa, type: 2}
+  puff: {fileID: 2100000, guid: 9b915963f238f5444b8bdfe5c6620f6a, type: 2}
+  wave: {fileID: 2100000, guid: 9b1bd76340d2c874f98482ab28808f98, type: 2}
+  glow: {fileID: 2100000, guid: 22913d9d99c6cf94a970f9eadd2675c1, type: 2}
+  streak: {fileID: 2100000, guid: 9932619f0087bc7419dc610f438f53e8, type: 2}
+  energy: {fileID: 2100000, guid: 5688ea58f888e154c866d90a566f039a, type: 2}
+  smoke: {fileID: 2100000, guid: 133b8e42fa5feb344bd9c8be05524e20, type: 2}
+  liquid: {fileID: 2100000, guid: 3373239f7ce841d48a311b8f673f110e, type: 2}
+  scorch: {fileID: 2100000, guid: 2d988142231fa4147b8974958f050de2, type: 2}
+  puddle: {fileID: 2100000, guid: 09a691ec42eecde4ab8431451d1b5078, type: 2}
+  trail: {fileID: 2100000, guid: e24a9b0278a00d546a95f310cc14d951, type: 2}
+  portraits:
+  - {fileID: 2800000, guid: 7d93902afb9762048ba21d1143341a8b, type: 3}
+  - {fileID: 2800000, guid: 2d8f91a1b6c80d949ab764e854d0ffb7, type: 3}
+  - {fileID: 2800000, guid: 06635f649de3e5e47bcd44d5dae12815, type: 3}
+  - {fileID: 2800000, guid: c7a587af9d91edd4da9f3256a8925cc3, type: 3}
+  - {fileID: 2800000, guid: 3a91199314cc48e4ca4419209141afa5, type: 3}
+  - {fileID: 2800000, guid: 0657135462bb6e3499a6bb6db8da89c1, type: 3}
+  - {fileID: 2800000, guid: dbbe713147c9b38458c665a30cf34f46, type: 3}
+  - {fileID: 2800000, guid: 8f408615dc6bd3543b7f86844cb2305a, type: 3}
+  prey: {fileID: 2800000, guid: 367ade3f6a68b884c856b2125da79e43, type: 3}
+  loading: {fileID: 2800000, guid: f29bd47d6248cf149ad97631ffa036cf, type: 3}
+  homeMusic: {fileID: 8300000, guid: 26ab134b7a05165418760306a6e9dd90, type: 3}
+  huntMusic: {fileID: 8300000, guid: 04d9be8aae9d561468b556115d5041a2, type: 3}
+  poolsMusic: {fileID: 8300000, guid: 26c5b6ecd42d4fe4aa47f5d0b720b8f1, type: 3}
+  yardMusic: {fileID: 8300000, guid: 1c180e2dec6d5094e8859f72a94fb952, type: 3}
+  bossMusic: {fileID: 8300000, guid: d969c3e8f2294d9478be4f333f370d32, type: 3}
+  duelMusic: {fileID: 8300000, guid: d8f4f37abc0ac4e48ae25017390e0b26, type: 3}
+  title: {fileID: 12800000, guid: 374f2e2766ab5a04ba3ff4074a295955, type: 3}
+  body: {fileID: 12800000, guid: 64a897f622162f146813202ddd766acb, type: 3}
+  strong: {fileID: 12800000, guid: 5ee162ca151881246b23dcc4ec6d06e9, type: 3}

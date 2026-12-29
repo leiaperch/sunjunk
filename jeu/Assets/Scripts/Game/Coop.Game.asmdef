@@ -1,0 +1,1 @@
+{ "name": "Coop.Game", "rootNamespace": "Coop.Game", "references": ["Coop.Sim", "Coop.Net", "Coop.UI", "UnityEngine.UI", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "autoReferenced": true }

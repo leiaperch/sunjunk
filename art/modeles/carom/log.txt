@@ -1,0 +1,22 @@
+03:03:04 | INFO: Data are loaded, start creating Blender stuff
+03:03:04 | INFO: Blender create Mesh node tripo_mesh_46ed7f4e-1ee1-4ead-9ca2-9a9ccca07c07
+03:03:05 | INFO: glTF import finished in 0.58s
+Info: Removed 6274 vertices
+SOMMETS SANS POIDS 0
+03:03:09 | INFO: Data are loaded, start creating Blender stuff
+03:03:09 | INFO: Blender create Mesh node tripo_mesh_e089f24b-abcc-4718-96c9-bb822ab5f5a9
+03:03:10 | INFO: glTF import finished in 0.22s
+03:03:11 | INFO: Data are loaded, start creating Blender stuff
+03:03:11 | INFO: Blender create Mesh node tripo_mesh_e089f24b-abcc-4718-96c9-bb822ab5f5a9
+03:03:11 | INFO: glTF import finished in 0.42s
+TRIANGLES {'Carom': 14000, 'Lance-pierre': 4199, 'Poche': 500, 'Élastique': 160, 'Bille': 440}
+CLIP repos images 1 121 hors de portée (cm) {'hand.R': 1.1}
+CLIP course images 131 148 hors de portée (cm) {'foot.L': 5.9, 'foot.R': 6.3}
+CLIP coup images 158 183 hors de portée (cm) {'hand.R': 2.9}
+DEMO images 193 364
+Info: Packed 1 file(s)
+Info: Saved as "carom.blend"
+ENREGISTRE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

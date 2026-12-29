@@ -1,0 +1,71 @@
+{
+ "fps": 30,
+ "clips": [
+  {
+   "name": "repos",
+   "first": 1,
+   "last": 73,
+   "loop": true
+  },
+  {
+   "name": "course",
+   "first": 83,
+   "last": 99,
+   "loop": true
+  },
+  {
+   "name": "coup",
+   "first": 109,
+   "last": 136,
+   "loop": false
+  },
+  {
+   "name": "super",
+   "first": 146,
+   "last": 170,
+   "loop": false
+  },
+  {
+   "name": "victoire",
+   "first": 180,
+   "last": 252,
+   "loop": true
+  },
+  {
+   "name": "aie",
+   "first": 262,
+   "last": 275,
+   "loop": false
+  },
+  {
+   "name": "tombe",
+   "first": 285,
+   "last": 307,
+   "loop": false
+  },
+  {
+   "name": "ko",
+   "first": 317,
+   "last": 377,
+   "loop": true
+  },
+  {
+   "name": "repos_poings",
+   "first": 387,
+   "last": 411,
+   "loop": true
+  },
+  {
+   "name": "course_poings",
+   "first": 421,
+   "last": 437,
+   "loop": true
+  },
+  {
+   "name": "coup_poings",
+   "first": 447,
+   "last": 460,
+   "loop": false
+  }
+ ]
+}

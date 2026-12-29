@@ -1,0 +1,141 @@
+@font-face { font-family: Bungee; src: url('@fontsource/bungee/files/bungee-latin-400-normal.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: Barlow; font-weight: 600; src: url('@fontsource/barlow/files/barlow-latin-600-normal.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: Barlow; font-weight: 800; src: url('@fontsource/barlow/files/barlow-latin-800-normal.woff2') format('woff2'); font-display: block; }
+
+:root {
+  --nuit: #2a1650;
+  --nuit-2: #42247a;
+  --clair: #fff6e0;
+  --acide: #c9f53a;
+  --soleil: #ffd21f;
+  --rose: #ff4f9a;
+  --menthe: #3ae0a4;
+  --danger: #ff5470;
+  --haut: env(safe-area-inset-top, 0px);
+  --bas: env(safe-area-inset-bottom, 0px);
+  --gauche: env(safe-area-inset-left, 0px);
+  --droite: env(safe-area-inset-right, 0px);
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #8f7bea; color: var(--clair); font: 600 16px/1.35 Barlow, sans-serif; overscroll-behavior: none; }
+body { position: fixed; inset: 0; user-select: none; -webkit-user-select: none; touch-action: none; }
+#vue { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#jeu { position: absolute; inset: 0; }
+[hidden] { display: none !important; }
+h1, h2, p { margin: 0; }
+h1, h2, .affiche { font-family: Bungee, sans-serif; font-weight: 400; line-height: 1; }
+
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; touch-action: manipulation; }
+button:focus-visible { outline: 3px solid var(--clair); outline-offset: 3px; }
+
+.plaque { background: var(--acide); color: var(--nuit); font: 400 20px/1 Bungee, sans-serif; min-height: 56px; padding: 0 26px; clip-path: polygon(0 10%, 97% 0, 100% 88%, 3% 100%); }
+.plaque:active { transform: translateY(2px); }
+.plaque:focus-visible, .champ:focus-visible { outline: 0; box-shadow: inset 0 0 0 4px var(--rose); }
+.plaque.douce { background: var(--nuit-2); color: var(--clair); }
+
+/* Choix du champion */
+.menu { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: calc(20px + var(--haut)) calc(20px + var(--droite)) calc(18px + var(--bas)) calc(20px + var(--gauche)); }
+.menu h1 { font-size: clamp(30px, 8.4vw, 58px); color: var(--clair); text-shadow: 0 4px 0 var(--nuit); max-width: 8em; }
+.fiche { background: var(--nuit); padding: 16px 18px 18px; clip-path: polygon(0 3%, 99% 0, 100% 97%, 1% 100%); }
+.fiche header { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.fiche h2 { font-size: 30px; color: var(--teinte, var(--acide)); }
+.fiche .role { font-weight: 800; }
+.fiche .detail { margin-top: 8px; min-height: 4.1em; }
+.fiche .detail b { font-weight: 800; color: var(--soleil); }
+.rang { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0; }
+.champ { min-height: 48px; background: var(--nuit-2); font-weight: 800; border-bottom: 5px solid var(--teinte); }
+.champ[aria-checked='true'] { background: var(--teinte); color: var(--nuit); }
+.fiche .plaque { width: 100%; }
+.commandes { margin-top: 10px; font-size: 14px; }
+
+@media (min-aspect-ratio: 1/1) {
+  .menu { flex-direction: row; align-items: flex-end; }
+  .menu h1 { align-self: flex-start; font-size: clamp(28px, 4.4vw, 58px); max-width: 6em; }
+  .fiche { width: min(430px, 48vw); }
+  .fiche .detail { min-height: 5.4em; }
+}
+@media (min-aspect-ratio: 1/1) and (max-height: 440px) {
+  .menu { padding-top: calc(12px + var(--haut)); padding-bottom: calc(10px + var(--bas)); }
+  .fiche { padding: 12px 16px; font-size: 14px; }
+  .fiche h2 { font-size: 24px; }
+  .rang { margin: 8px 0; }
+}
+
+/* Partie en cours */
+.zone { position: absolute; top: 0; bottom: 0; width: 50%; touch-action: none; }
+.zone.depl { left: 0; }
+.zone.vise { right: 0; }
+.manche { position: absolute; width: 116px; height: 116px; margin: -58px 0 0 -58px; border-radius: 50%; background: rgb(42 22 80 / .28); border: 3px solid rgb(255 246 224 / .5); pointer-events: none; opacity: .75; }
+.manche.live { opacity: 1; }
+.manche i { position: absolute; inset: 29px; border-radius: 50%; background: var(--clair); opacity: .85; }
+.manche span { position: absolute; left: 50%; top: 100%; transform: translate(-50%, 6px); font-weight: 800; text-shadow: 0 1px 4px var(--nuit); }
+.manche.depl { left: calc(92px + var(--gauche)); top: calc(100% - 104px - var(--bas)); }
+.manche.vise { left: calc(100% - 92px - var(--droite)); top: calc(100% - 104px - var(--bas)); }
+.manche.vise i { background: var(--danger); }
+
+.super { position: absolute; right: calc(24px + var(--droite)); bottom: calc(184px + var(--bas)); width: 82px; height: 82px; border-radius: 50%; touch-action: none; background: conic-gradient(var(--soleil) calc(var(--charge, 0) * 360deg), rgb(42 22 80 / .75) 0); }
+.super i { position: absolute; inset: 8px; border-radius: 50%; background: var(--nuit); display: grid; place-items: center; color: var(--clair); }
+.super svg { width: 36px; height: 36px; }
+.super.pret i { background: var(--soleil); color: var(--nuit); }
+.super.pret { animation: bat .7s ease-in-out infinite alternate; }
+.super b { position: absolute; right: 0; bottom: calc(100% + 6px); white-space: nowrap; font-weight: 800; text-shadow: 0 1px 5px var(--nuit), 0 0 2px var(--nuit); }
+@media (max-height: 440px) { .super { right: calc(168px + var(--droite)); bottom: calc(40px + var(--bas)); } }
+@keyframes bat { to { transform: scale(1.09); } }
+
+.bete { position: absolute; top: calc(12px + var(--haut)); left: 50%; transform: translateX(-50%); width: min(430px, calc(100% - 140px)); pointer-events: none; }
+.bete .vie { position: relative; height: 20px; background: var(--nuit); clip-path: polygon(0 0, 100% 12%, 99% 100%, 1% 88%); }
+.bete .vie i { position: absolute; inset: 4px; background: var(--acide); transform-origin: left; }
+.bete .vie s { position: absolute; top: 0; bottom: 0; width: 3px; background: var(--nuit); }
+.bete .soleil { display: flex; justify-content: center; align-items: center; gap: 5px; margin-top: 7px; }
+.bete .soleil svg { width: 26px; height: 26px; color: var(--clair); filter: drop-shadow(0 1px 1px var(--nuit)); }
+.bete .soleil u { width: 24px; height: 12px; background: var(--nuit); border: 2px solid var(--clair); transform: skewX(-14deg); }
+.bete .soleil u.on { background: #ff8a1f; }
+.bete .corne { margin-left: 4px; }
+.bete .corne.off { opacity: .35; }
+
+.pause { position: absolute; top: calc(8px + var(--haut)); right: calc(12px + var(--droite)); width: 48px; height: 48px; background: var(--nuit); clip-path: polygon(0 6%, 96% 0, 100% 94%, 5% 100%); display: grid; place-items: center; }
+.pause svg { width: 22px; height: 22px; }
+.temps { position: absolute; top: calc(20px + var(--haut)); left: calc(18px + var(--gauche)); font-weight: 800; font-variant-numeric: tabular-nums; text-shadow: 0 1px 4px var(--nuit); pointer-events: none; }
+
+.calque { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.barre { position: absolute; left: 0; top: 0; width: 66px; margin-left: -33px; text-align: center; font: 800 13px/1.2 Barlow, sans-serif; text-shadow: 0 0 3px var(--nuit), 0 1px 3px var(--nuit); }
+.barre div { height: 9px; background: var(--nuit); padding: 2px; }
+.barre div i { display: block; height: 100%; background: var(--menthe); transform-origin: left; }
+.barre.bas div i { background: var(--danger); }
+.barre.relever div i { background: var(--soleil); }
+.chiffre { position: absolute; left: 0; top: 0; font: 400 20px/1 Bungee, sans-serif; color: #fff; -webkit-text-stroke: 5px var(--nuit); paint-order: stroke fill; }
+.chiffre.fort { font-size: 32px; color: var(--soleil); }
+.chiffre.rate { font-size: 17px; color: #d8caff; }
+.chiffre.mal { color: #ff9fb0; }
+.fleche { position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; background: var(--nuit); display: grid; place-items: center; border-radius: 50%; color: var(--ton); }
+.fleche svg { width: 26px; height: 26px; }
+.fleche::before { content: ''; position: absolute; inset: -9px; background: var(--ton); clip-path: polygon(100% 50%, 86% 36%, 86% 64%); transform: rotate(var(--cap)); }
+
+.annonce { position: absolute; left: 50%; top: 24%; transform: translateX(-50%); width: max-content; max-width: 90%; text-align: center; font: 400 clamp(22px, 6.4vw, 40px)/1.05 Bungee, sans-serif; color: var(--clair); -webkit-text-stroke: 7px var(--nuit); paint-order: stroke fill; pointer-events: none; animation: pose .28s cubic-bezier(.2, 1.5, .4, 1); }
+@keyframes pose { from { transform: translateX(-50%) scale(1.5); opacity: 0; } }
+.aide { position: absolute; left: 50%; top: calc(86px + var(--haut)); transform: translateX(-50%); width: max-content; max-width: min(88%, 420px); background: var(--nuit); padding: 8px 14px; text-align: center; pointer-events: none; }
+.rouge { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 90px 20px var(--danger); opacity: 0; transition: opacity .2s; }
+
+/* À la souris, les manches ne servent pas */
+@media (hover: hover) and (pointer: fine) {
+  .manche { display: none; }
+  .super { right: calc(28px + var(--droite)); bottom: calc(28px + var(--bas)); }
+}
+
+/* Pause et fin */
+.voile { position: absolute; inset: 0; background: rgb(42 22 80 / .62); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.carte { background: var(--nuit); padding: 24px 22px; width: min(400px, 100%); max-height: 100%; overflow: auto; touch-action: pan-y; }
+.carte h2 { font-size: 30px; color: var(--acide); }
+.carte.perdu h2 { color: #ff9fb0; }
+.carte p { margin-top: 8px; }
+.carte .plaque { width: 100%; margin-top: 12px; }
+.butin { list-style: none; margin: 16px 0 6px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.butin li { display: flex; align-items: center; gap: 10px; background: var(--nuit-2); padding: 10px; }
+.butin svg { width: 34px; height: 34px; flex: none; }
+.butin svg { color: var(--soleil); }
+.butin b { font: 400 22px/1 Bungee, sans-serif; display: block; }
+.butin li.vide { opacity: .6; }
+.muet { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@media (prefers-reduced-motion: reduce) { .super.pret, .annonce { animation: none; } }

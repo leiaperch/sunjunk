@@ -1,0 +1,8 @@
+{
+  "name": "rpg-coop-atelier",
+  "private": true,
+  "type": "module",
+  "description": "Modelage des personnages, du lézard et du décor, exporté vers le projet Unity",
+  "scripts": { "export": "node src/export.js", "apercu": "node src/preview.js" },
+  "dependencies": { "three": "0.188.0" }
+}

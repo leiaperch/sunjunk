@@ -1,0 +1,53 @@
+{
+ "fps": 30,
+ "clips": [
+  {
+   "name": "repos",
+   "first": 1,
+   "last": 91,
+   "loop": true
+  },
+  {
+   "name": "course",
+   "first": 101,
+   "last": 115,
+   "loop": true
+  },
+  {
+   "name": "coup",
+   "first": 125,
+   "last": 147,
+   "loop": false
+  },
+  {
+   "name": "super",
+   "first": 157,
+   "last": 201,
+   "loop": false
+  },
+  {
+   "name": "victoire",
+   "first": 211,
+   "last": 259,
+   "loop": true
+  },
+  {
+   "name": "aie",
+   "first": 269,
+   "last": 282,
+   "loop": false
+  },
+  {
+   "name": "tombe",
+   "first": 292,
+   "last": 314,
+   "loop": false
+  },
+  {
+   "name": "ko",
+   "first": 324,
+   "last": 384,
+   "loop": true
+  }
+ ]
+}

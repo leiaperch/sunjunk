@@ -1,0 +1,1 @@
+{ "name": "Coop.UI", "rootNamespace": "Coop.UI", "references": ["Coop.Sim", "UnityEngine.UI", "Unity.InputSystem"], "autoReferenced": true }

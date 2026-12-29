@@ -1,0 +1,5 @@
+*
+!jeu/Assets/Scripts/Sim
+!jeu/Assets/Scripts/Net
+!serveur/*.cs
+!serveur/*.csproj

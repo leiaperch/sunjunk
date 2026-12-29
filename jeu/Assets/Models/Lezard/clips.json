@@ -1,0 +1,101 @@
+{
+ "fps": 30,
+ "clips": [
+  {
+   "name": "bronze",
+   "first": 1,
+   "last": 121,
+   "loop": true
+  },
+  {
+   "name": "repos",
+   "first": 131,
+   "last": 203,
+   "loop": true
+  },
+  {
+   "name": "marche",
+   "first": 213,
+   "last": 241,
+   "loop": true
+  },
+  {
+   "name": "charge",
+   "first": 251,
+   "last": 264,
+   "loop": true
+  },
+  {
+   "name": "sonne",
+   "first": 274,
+   "last": 328,
+   "loop": true
+  },
+  {
+   "name": "rugit",
+   "first": 338,
+   "last": 386,
+   "loop": false
+  },
+  {
+   "name": "charge_prep",
+   "first": 396,
+   "last": 426,
+   "loop": false
+  },
+  {
+   "name": "balaye_prep",
+   "first": 436,
+   "last": 460,
+   "loop": false
+  },
+  {
+   "name": "balaye",
+   "first": 470,
+   "last": 530,
+   "loop": false
+  },
+  {
+   "name": "crache_prep",
+   "first": 540,
+   "last": 570,
+   "loop": false
+  },
+  {
+   "name": "crache",
+   "first": 580,
+   "last": 607,
+   "loop": false
+  },
+  {
+   "name": "assomme",
+   "first": 617,
+   "last": 635,
+   "loop": false
+  },
+  {
+   "name": "creuse",
+   "first": 645,
+   "last": 672,
+   "loop": false
+  },
+  {
+   "name": "sort",
+   "first": 682,
+   "last": 730,
+   "loop": false
+  },
+  {
+   "name": "aie",
+   "first": 740,
+   "last": 756,
+   "loop": false
+  },
+  {
+   "name": "meurt",
+   "first": 766,
+   "last": 872,
+   "loop": false
+  }
+ ]
+}
