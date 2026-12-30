@@ -37,3 +37,7 @@ __pycache__/
 serveur/**/bin/
 serveur/**/obj/
 !serveur/**/*.csproj
+
+# Notes de travail
+/HANDOFF.md
+/art/**/PROMPTS.md
