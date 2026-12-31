@@ -92,7 +92,6 @@ L'hébergement, les réglages et les tests sont décrits dans le [guide du serve
 | `jeu` | Projet Unity |
 | `serveur` | Serveur multijoueur, client de démonstration et tests |
 | `art` | Sources des champions et des monstres, scripts Blender, musique |
-| `docs` | Conception du jeu |
 | `prototype` | Première version jouable, dans le navigateur |
 
 ## État

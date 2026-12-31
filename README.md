@@ -92,7 +92,6 @@ Hosting, settings and tests are described in the [server guide](serveur/LISEZMOI
 | `jeu` | Unity project |
 | `serveur` | Multiplayer server, demo client and tests |
 | `art` | Champion and monster sources, Blender scripts, music |
-| `docs` | Game design, in French |
 | `prototype` | First playable version, in the browser |
 
 ## Status
